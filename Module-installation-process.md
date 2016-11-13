@@ -1,3 +1,5 @@
+These are the steps minstall takes, to install the local modules:
+
 1. Look for a `modules`-folder, and for modules in it
 1. Gather the module details from the package.json of every module.
 1. Remove all module-symlinks from the root-`node_modules`
