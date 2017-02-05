@@ -20,6 +20,6 @@ These are the steps minstall takes, to install the local modules:
     1. move all the packages from the root-node_modules-folder that would have caused conflicts to the newly created module-node_modules-folder
     1. move all the cached packages from step 6.2 (those in `module.folderName + '_cache'` in the root-node_modules) out of that folder, to their original place in the root-node_modules
     1. delete the `module.folderName + '_cache'`-folder created in step 6.1 from the root-node_modules
-1. create a symlink in the root-node_modules that points to the module
 1. update the list of installed packages
 1. start over at step 4 with the next module until all modules are installed
+1. if the `--no-link` flag is not set, symlink all the modules to the root-node_modules
